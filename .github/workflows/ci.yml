@@ -9,10 +9,6 @@ on:
 permissions:
   contents: read
 
-defaults:
-  run:
-    working-directory: app-sentra
-
 jobs:
   lint-test:
     runs-on: ubuntu-24.04
